@@ -1,0 +1,95 @@
+300:start
+500:start
+700:start
+900:start
+1100:start
+1250:cross
+1400:cross
+1550:cross
+1700:cross
+1850:cross
+2000:cross
+2150:cross
+2300:cross
+2450:cross
+2600:cross
+2750:cross
+2900:cross
+3050:cross
+3200:cross
+3350:cross
+3500:cross
+3650:cross
+3800:cross
+3950:cross
+4100:cross
+4250:cross
+4400:cross
+4550:cross
+4700:cross
+4850:cross
+5000:cross
+5150:cross
+5300:cross
+5450:cross
+5600:cross
+5750:cross
+5900:cross
+6050:cross
+6200:cross
+6350:cross
+6500:cross
+6650:cross
+6800:cross
+6950:cross
+7100:cross
+7250:cross
+7400:cross
+7550:cross
+7700:cross
+7850:cross
+8000:cross
+8150:cross
+8300:cross
+8450:cross
+8600:cross
+8750:cross
+8900:cross
+9050:cross
+9200:cross
+9350:cross
+9500:cross
+9650:cross
+9800:cross
+9950:cross
+10100:cross
+10250:cross
+10400:cross
+10550:cross
+10700:cross
+10850:cross
+11000:cross
+11150:cross
+11300:cross
+11450:cross
+11600:cross
+11750:cross
+11900:cross
+12050:cross
+12200:cross
+12350:cross
+12500:cross
+12650:cross
+axis 13000:ly:0:200
+axis 13250:ry:0:10
+axis 13300:ry:255:10
+axis 13400:lx:255:150
+13600:cross:10
+axis 13700:ly:0:300
+axis 13800:rx:0:10
+axis 13900:rx:255:10
+axis 14100:ry:0:10
+14300:start
+14500:start
+axis 14600:ly:0:300
+axis 14700:ry:0:10

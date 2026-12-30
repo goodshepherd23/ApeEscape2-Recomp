@@ -1,0 +1,99 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Ape Escape 2",
+  "repo": "goodshepherd23/ApeEscape2-Recomp",
+  "inputs": [
+    {
+      "id": "disc",
+      "label": "Game disc",
+      "help": "USA release, serial SLUS-20685, as one full .iso.",
+      "role": "disc",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "iso"
+          ]
+        }
+      ],
+      "check": {
+        "iso9660": "SLUS_206.85",
+        "ids": [
+          "SLUS-20685"
+        ]
+      }
+    }
+  ],
+  "prepare": {
+    "program": [
+      "ApeEscape2.cmd"
+    ],
+    "args": [
+      "--prepare",
+      "--disc={input:disc}",
+      "--data={data}"
+    ],
+    "label": "Recompiling and building the game from your disc",
+    "done": [
+      "{data}/engine/build/native-ae2/ps2run.exe",
+      "{data}/built.json"
+    ]
+  },
+  "start": {
+    "program": [
+      "ApeEscape2.cmd"
+    ],
+    "args": [
+      "--play",
+      "--disc={input:disc}",
+      "--data={data}"
+    ]
+  },
+  "saves": [
+    "{data}/saves/ApeEscape2.ps2",
+    "{data}/saves/keys.ini",
+    "{data}/saves/states"
+  ],
+  "folders": {
+    "saves": [
+      {
+        "path": "{data}/saves"
+      }
+    ],
+    "logs": [
+      {
+        "path": "{data}/logs"
+      }
+    ],
+    "textures": [
+      {
+        "path": "{data}/textures"
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "logs",
+      "label": "Logs",
+      "open": "logs"
+    },
+    {
+      "id": "textures",
+      "label": "HD textures",
+      "help": "Unpack a PCSX2 texture pack into this folder. Optional, not included.",
+      "open": "textures"
+    }
+  ],
+  "exit_codes": {
+    "120": "The game isn't built yet. Set it up again from your disc image on the game's page.",
+    "121": "The disc image is missing. Choose it again on the game's page.",
+    "122": "This version is newer than the game that was built. Set it up again on the game's page; saves are kept.",
+    "123": "The game could not be started. The logs say why."
+  },
+  "system": {
+    "windows": {
+      "version": "10"
+    }
+  }
+}
